@@ -12,11 +12,14 @@ export function Hero() {
     <header className="hero" id="top">
       <div className="wrap hero-grid">
         <div className="hero-copy">
-          <motion.p className="hero-inst small" {...rise(0.05)}>
-            {project.university}
-            <br />
-            <span className="faint">{project.department}</span>
-          </motion.p>
+          <motion.div className="hero-author" {...rise(0.05)}>
+            <img src={`${import.meta.env.BASE_URL}${project.author.photo}`} alt={`Portrait of ${project.author.name}`} width={72} height={72} />
+            <div className="small">
+              <p className="hero-author-name">{project.author.name}</p>
+              <p className="muted">{project.author.role}, {project.university}</p>
+              <p className="faint">{project.department}</p>
+            </div>
+          </motion.div>
 
           <motion.h1 className="display hero-h1" {...rise(0.12)}>{project.headline}</motion.h1>
 

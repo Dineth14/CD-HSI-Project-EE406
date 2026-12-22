@@ -3,8 +3,6 @@ import { students, supervisors, type Person } from '../content/team/team'
 import { project } from '../content/project/project'
 
 const BASE = import.meta.env.BASE_URL
-// first given initial + surname initial: 'M.T. Firdous' -> MF, 'Prof. Roshan Godaliyadda' -> RG
-const initials = (n: string) => { const p = n.replace(/^Prof\.\s*/, '').split(/[\s.]+/).filter(Boolean); return p[0][0] + p[p.length - 1][0] }
 
 export function Team() {
   return (
@@ -27,7 +25,7 @@ export function Team() {
 function PersonRow({ p, big }: { p: Person; big?: boolean }) {
   return (
     <li className={`person ${big ? 'person-big' : ''}`}>
-      {p.photo ? <img className="ph" src={`${BASE}${p.photo}`} alt="" loading="lazy" /> : <span className="ph ph-init mono" aria-hidden="true">{initials(p.name)}</span>}
+      {p.photo && <img className="ph" src={`${BASE}${p.photo}`} alt="" loading="lazy" />}
       <div>
         <p className="person-name">{p.name}</p>
         <p className="small muted">{p.role}</p>

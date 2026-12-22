@@ -21,6 +21,8 @@ export const project = {
   status: { label: 'In progress', detail: '14-week plan registered December 2026' },
   repository: '', // add the EE406 code repository URL when it is public
   previousPortfolio: 'https://dineth14.github.io/CD-HSI-Project/',
+  // shown at the top of the hero
+  author: { name: 'Dineth Perera', role: 'Undergraduate researcher', photo: 'media/team/perera.webp', github: 'https://github.com/Dineth14' },
   lastUpdated: '2026-12-22',
 }
 

@@ -31,7 +31,11 @@
   -webkit-mask-image: radial-gradient(ellipse 75% 70% at 62% 48%, #000 25%, transparent 78%);
 }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr); gap: clamp(2.5rem, 5vw, 5rem); align-items: center; }
-.hero-inst { margin: 0 0 1.8rem; line-height: 1.45; }
+/* author block: the one portrait on the page sits at the start of the hero */
+.hero-author { display: flex; align-items: center; gap: 1rem; margin: 0 0 1.9rem; }
+.hero-author img { width: 4.5rem; height: 4.5rem; flex: none; object-fit: cover; border-radius: 2px; border: 1px solid var(--line-strong); box-shadow: 0 0 0 3px var(--bg), 0 0 0 4px color-mix(in srgb, var(--boundary) 55%, transparent); }
+.hero-author p { margin: 0; line-height: 1.45; }
+.hero-author-name { font-size: 1rem; font-weight: 560; color: var(--text); letter-spacing: -0.005em; }
 .hero-h1 { max-width: 13ch; }
 .hero-title { margin: 1.7rem 0 .9rem; padding-left: .95rem; border-left: 2px solid var(--boundary); font-weight: 500; font-size: 1.02rem; line-height: 1.45; max-width: 44ch; }
 .hero-sum { margin: 0; color: var(--muted); max-width: 52ch; }
@@ -365,7 +369,6 @@
 .person-name { font-weight: 540; margin-bottom: .2rem !important; }
 .person-big .person-name { font-size: 1.15rem; letter-spacing: -0.01em; }
 .ph { width: 4.5rem; height: 4.5rem; flex: none; object-fit: cover; border-radius: 2px; border: 1px solid var(--line-strong); }
-.ph-init { display: grid; place-items: center; border: 1px solid var(--line-strong); background: var(--bg-2); color: var(--muted); font-size: .85rem; }
 .person-links { margin-top: .5rem !important; display: flex; gap: 1rem; }
 .person-resp { margin: .5rem 0 0; padding-left: 1rem; }
 @media (max-width: 860px) { .tm-sup, .tm-stu { grid-template-columns: 1fr; } .person { padding-right: 0; border-bottom: 1px solid var(--line); } }
