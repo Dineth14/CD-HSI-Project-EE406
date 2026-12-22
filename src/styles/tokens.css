@@ -1,0 +1,56 @@
+/*
+  Design tokens. Colour carries meaning on this site:
+    --region   mint   = changed region (what changed)
+    --boundary amber  = boundary / edge structure (where it ends)
+    --signal   blue   = interaction (links, focus, the time axis)
+  These match the convention of the EE405 result figures (cyan prediction, yellow ground-truth boundary).
+*/
+@theme {
+  --color-bg: #080b10;
+  --color-bg-2: #10151d;
+  --color-surface: #161d27;
+  --color-line: #252d38;
+  --color-line-strong: #34404f;
+  --color-text: #f2f5f8;
+  --color-muted: #9ba8b8;
+  --color-faint: #6b7889;
+  --color-region: #5de4c7;
+  --color-boundary: #e8b04b;
+  --color-signal: #78a9ff;
+
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'Geist Mono Variable', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+}
+
+:root {
+  --bg: var(--color-bg);
+  --bg-2: var(--color-bg-2);
+  --surface: var(--color-surface);
+  --line: var(--color-line);
+  --line-strong: var(--color-line-strong);
+  --text: var(--color-text);
+  --muted: var(--color-muted);
+  --faint: var(--color-faint);
+  --region: var(--color-region);
+  --boundary: var(--color-boundary);
+  --signal: var(--color-signal);
+
+  /* type scale: fluid, about a perfect fourth at desktop */
+  --fs-display: clamp(2.4rem, 1.35rem + 3.2vw, 4.3rem);
+  --fs-h2: clamp(1.85rem, 1.25rem + 2.1vw, 2.9rem);
+  --fs-h3: clamp(1.15rem, 1.02rem + 0.5vw, 1.4rem);
+  --fs-lead: clamp(1.15rem, 1.03rem + 0.5vw, 1.4rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.875rem;
+  --fs-micro: 0.75rem;
+
+  --measure: 64ch;
+  --wrap: 1240px;
+  --gutter: clamp(1.25rem, 0.6rem + 2.6vw, 3rem);
+  --section-gap: clamp(5.5rem, 3rem + 7vw, 9.5rem);
+  --radius-s: 3px;
+  --radius-m: 6px;
+
+  --ease: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --dur: 320ms;
+}
