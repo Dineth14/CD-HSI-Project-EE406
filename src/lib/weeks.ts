@@ -22,8 +22,8 @@ export const weekSlug = (n: number) => `week-${String(n).padStart(2, '0')}`
 
 const when = (n: number): When => {
   const c = timeline.currentWeek
-  if (c === null) return 'unknown'
-  return n < c ? 'past' : n === c ? 'current' : 'upcoming'
+  if (c !== null) return n < c ? 'past' : n === c ? 'current' : 'upcoming'
+  return n <= timeline.lastStarted ? 'past' : 'upcoming' // in a break, before week 1 or after week 14
 }
 
 export const allWeeks: Week[] = Array.from({ length: timeline.totalWeeks }, (_, i) => {

@@ -40,7 +40,15 @@ ORBIT-Mamba turns the EE406 idea into a concrete model: recognising a changed re
 - Keep the EE405 encoder family (visual state-space models), but replace the inference-time refinement of MambaRefine-CD with a boundary stream that exists only during training.
 - Publish results on this site after the manuscript is published.
 
-## Next week
+## Over the year-end break (21 – 27 Dec)
 
-- Revise the draft.
-- Prepare a short explainer of the method.
+The faculty calendar has no teaching this week. The work carried on:
+
+- Revising the ORBIT-Mamba draft.
+- Made a short explainer video that walks through the method.
+
+The manuscript is a draft and has not been submitted.
+
+## Next teaching week (week 4, from 28 Dec)
+
+- Finish the revisions.

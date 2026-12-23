@@ -41,8 +41,10 @@ Every teaching week (1 to 14) already has a page at `#/journal/week-01` ... `#/j
 without a published entry shows what the registered plan schedules for it. Publishing an entry adds your
 write-up on top of that plan.
 
-Each week, also update `src/content/project/timeline.ts`: set `currentWeek` to the current teaching week and
-add that week's dates to `weekDates`.
+Week dates and the current week come from `src/content/project/timeline.ts`, which holds the faculty calendar
+(approved 24.08.2026): teaching-week Mondays plus the year-end break, mid-semester exams and exam weeks. The site works
+out the current week from today's date in Sri Lanka, so it needs no weekly edit. Change it only if the faculty
+revises the calendar.
 
 1. Copy `src/content/weekly/_template.md` to `src/content/weekly/week-05.md` (weeks 1 and 2 already exist).
    The `week` number decides which week page it appears on.

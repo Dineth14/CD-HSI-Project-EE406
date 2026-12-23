@@ -1,23 +1,17 @@
 ---
 week: 4
-title: Revising ORBIT-Mamba
-dates: 21 – 27 Dec 2026
+title: ""
+dates: 28 Dec 2026 – 3 Jan 2027
 phase: report
-summary: This week goes into revising the ORBIT-Mamba draft and into a short explainer video of the method. The week is still in progress.
-published: true
+summary: ""
+published: false
 updated: 2026-12-23
 github: ""
 ---
 
-## Activities so far
+<!-- Draft. Week 4 starts on 28 Dec 2026 (faculty calendar). Write it up from what actually happens that week,
+     then set published: true. The revisions and explainer video from the year-end break are on the week 3 page. -->
 
-- Revising the ORBIT-Mamba manuscript drafted in [week 3](#/journal/week-03).
-- Made a short explainer video that walks through the method.
-
-## Status
-
-The manuscript is a draft and has not been submitted. Results stay off this site until it is published; the [method summary in week 3](#/journal/week-03) describes what the paper proposes.
+## Activities completed
 
 ## Next week
-
-- Finish the revisions.

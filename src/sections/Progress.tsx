@@ -47,7 +47,10 @@ export function JournalSection() {
           ))}
         </nav>
         <p className="micro faint wk-strip-key">
-          Filled: written up. Outlined: plan only.{timeline.currentWeek !== null && ` Week ${timeline.currentWeek} is the current teaching week.`}
+          Filled: written up. Outlined: plan only.
+          {timeline.currentWeek !== null && ` Week ${timeline.currentWeek} is the current teaching week (${timeline.weekDates[timeline.currentWeek]}).`}
+          {timeline.gapNow && ` No teaching now: ${timeline.gapNow.label.toLowerCase()}, ${timeline.gapNow.dates}.`}
+          {timeline.gapNow && timeline.gapNow.after < timeline.totalWeeks && ` Week ${timeline.gapNow.after + 1} starts ${timeline.weekDates[timeline.gapNow.after + 1].split(' – ')[0]}.`}
         </p>
         {recent.length === 0 ? (
           <div className="jr-empty">
